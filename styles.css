@@ -1,0 +1,1142 @@
+:root {
+  /* Neutral surfaces & typography (Executive Deep Material Light) */
+  --ground: #F5F7FA;
+  --surface: #FFFFFF;
+  --ink: #171B21;
+  --muted: #4A5568;
+  --faint: #718096;
+  --hairline: #E2E8F0;
+  --subtle-bg: #EEF2F7;
+  --track-bg: #E4EAF2;
+  --input-bg: #FFFFFF;
+  --input-border: #C4CEDB;
+  --bar-workable: #E6ECF4;
+  --bar-worked: #CFD8E4;
+  --target-tick: #1E3A5F;
+  --avg-line: #1E3A5F;
+  --hero-color: #1E3A5F;
+  --card-border: #D5DDE6;
+  --card-radius: 26px;
+  --control-radius: 20px;
+
+  /* Chart gridlines */
+  --chart-grid: rgba(30, 58, 95, 0.14);
+  --chart-grid-strong: rgba(30, 58, 95, 0.24);
+  --chart-axis: rgba(30, 58, 95, 0.34);
+
+  /* 1. DEEP NAVY (Hero Variable, Totale Annuo, Import PDF) */
+  --color-blue: #1E3A5F;
+  --color-blue-bg: #E4ECF6;
+  --color-blue-text: #132944;
+  --color-blue-border: #B4C8DF;
+
+  /* 2. DEEP FOREST GREEN (Commissione A, Attività Lavorata, Ahead, Success >80%) */
+  --color-green: #12613A;
+  --color-green-bg: #E2F2EA;
+  --color-green-text: #0C4327;
+  --color-green-border: #A0D3B9;
+
+  /* 3. DEEP SLATE INDIGO (Commissione B, Budget Aziendale, Demo Mode) */
+  --color-purple: #4A3F7A;
+  --color-purple-bg: #ECE9F7;
+  --color-purple-text: #2F2654;
+  --color-purple-border: #C4BBE2;
+
+  /* 4. RICH GOLD / MUSTARD (50–80%, Pacing warning, Simulated, Acceleratore) */
+  --color-amber: #D99B00;
+  --color-amber-bg: #FEF6DC;
+  --color-amber-text: #7A5200;
+  --color-amber-border: #F2D27A;
+
+  /* 5. CLEAR CRIMSON RED (Ritardo/Behind, Log out, Exit, Reset, Errori) */
+  --color-red: #C62828;
+  --color-red-bg: #FDECEC;
+  --color-red-text: #7F1D1D;
+  --color-red-border: #F2B5B5;
+
+  /* Semantic status mappings directly using the 5 colors */
+  --status-ahead-bg: var(--color-green-bg);
+  --status-ahead-border: var(--color-green-border);
+  --status-amber-bg: var(--color-amber-bg);
+  --status-amber-border: var(--color-amber-border);
+  --status-behind-bg: var(--color-red-bg);
+  --status-behind-border: var(--color-red-border);
+
+  /* Action buttons & badges */
+  --btn-primary-bg: var(--color-blue-bg);
+  --btn-primary-color: var(--color-blue-text);
+  --btn-primary-border: var(--color-blue-border);
+  --btn-exit-bg: var(--color-red-bg);
+  --btn-exit-color: var(--color-red-text);
+  --btn-exit-border: var(--color-red-border);
+  --demo-badge-bg: var(--color-purple-bg);
+  --demo-badge-color: var(--color-purple);
+  --demo-badge-border: var(--color-purple-border);
+}
+
+[data-theme="dark"] {
+  /* Neutral surfaces & typography (Material You Dark) */
+  --ground: #131314;
+  --surface: #1E1F20;
+  --ink: #E3E3E3;
+  --muted: #C4C7C5;
+  --faint: #8E918F;
+  --hairline: #36393E;
+  --subtle-bg: #282A2C;
+  --track-bg: #282A2C;
+  --input-bg: #1E1F20;
+  --input-border: #5E6267;
+  --bar-workable: #282A2C;
+  --bar-worked: rgba(255, 255, 255, 0.08);
+  --target-tick: #E3E3E3;
+  --avg-line: #A8C7FA;
+  --hero-color: #A8C7FA;
+  --card-border: #36393E;
+  --card-radius: 26px;
+  --control-radius: 20px;
+
+  /* Chart gridlines */
+  --chart-grid: rgba(255, 255, 255, 0.09);
+  --chart-grid-strong: rgba(255, 255, 255, 0.16);
+  --chart-axis: rgba(255, 255, 255, 0.22);
+
+  /* 1. AZZURRO (Google Pastel Blue 200 - Hero Variable, Totale Annuo, Import PDF) */
+  --color-blue: #A8C7FA;
+  --color-blue-bg: rgba(168, 199, 250, 0.14);
+  --color-blue-text: #D3E3FD;
+  --color-blue-border: rgba(168, 199, 250, 0.35);
+
+  /* 2. VERDE (Vibrant Emerald - Commissione A, Attività Lavorata, Ahead, Success) */
+  --color-green: #10B981;
+  --color-green-bg: rgba(16, 185, 129, 0.14);
+  --color-green-text: #6EE7B7;
+  --color-green-border: rgba(16, 185, 129, 0.35);
+
+  /* 3. VIOLA (Google Pastel Purple / Lavender 200 - Commissione B, Budget Aziendale, Demo Mode) */
+  --color-purple: #D0BCFF;
+  --color-purple-bg: rgba(208, 188, 255, 0.14);
+  --color-purple-text: #E8DEF8;
+  --color-purple-border: rgba(208, 188, 255, 0.35);
+
+  /* 4. GIALLO / AMBRA (Vibrant Gold - Pacing warning, Privacy, Simulated, Acceleratore) */
+  --color-amber: #F59E0B;
+  --color-amber-bg: rgba(245, 158, 11, 0.14);
+  --color-amber-text: #FCD34D;
+  --color-amber-border: rgba(245, 158, 11, 0.35);
+
+  /* 5. ROSSO (Vibrant Coral Red - Ritardo/Behind, Log out, Exit, Reset, Errori) */
+  --color-red: #EF4444;
+  --color-red-bg: rgba(239, 68, 68, 0.14);
+  --color-red-text: #FCA5A5;
+  --color-red-border: rgba(239, 68, 68, 0.35);
+
+  /* Semantic status mappings directly using the 5 colors */
+  --status-ahead-bg: var(--color-green-bg);
+  --status-ahead-border: var(--color-green-border);
+  --status-amber-bg: var(--color-amber-bg);
+  --status-amber-border: var(--color-amber-border);
+  --status-behind-bg: var(--color-red-bg);
+  --status-behind-border: var(--color-red-border);
+
+  /* Action buttons & badges */
+  --btn-primary-bg: #A8C7FA;
+  --btn-primary-color: #062E6F;
+  --btn-primary-border: #A8C7FA;
+  --btn-exit-bg: var(--color-red-bg);
+  --btn-exit-color: var(--color-red);
+  --btn-exit-border: var(--color-red-border);
+  --demo-badge-bg: var(--color-purple-bg);
+  --demo-badge-color: var(--color-purple);
+  --demo-badge-border: var(--color-purple-border);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: 'Google Sans Text', 'Google Sans', sans-serif;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+a {
+  color: var(--hero-color);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+input {
+  font: inherit;
+  color: var(--ink);
+  border-radius: 12px;
+}
+input:focus {
+  outline: none;
+  border-color: var(--hero-color) !important;
+  box-shadow: 0 0 0 2px rgba(168, 199, 250, 0.25);
+}
+
+button {
+  font-family: 'Google Sans Text', 'Google Sans', sans-serif !important;
+  color: inherit;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+button:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+[data-theme="dark"] button:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+
+@keyframes eplanCardIn {
+  0% { opacity: 0; transform: translateY(6px); }
+  99% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes eplanBarGrowY { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes eplanBarGrowX { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes eplanBarFillRight { from { width: 0; } }
+@keyframes eplanFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes eplanPopoverInDown { from { opacity: 0; transform: translateY(-5px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes eplanPopoverInUp { from { opacity: 0; transform: translateY(5px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes eplanPulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 0 rgba(176, 96, 0, 0.55); }
+  50% { opacity: 0.22; transform: scale(0.86); box-shadow: 0 0 0 4px rgba(176, 96, 0, 0); }
+}
+
+.eplan-card {
+  position: relative;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, background-color 0.2s ease;
+}
+[data-theme="dark"] .eplan-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.32);
+}
+.eplan-card:hover {
+  z-index: 20;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+}
+[data-theme="dark"] .eplan-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45) !important;
+}
+
+.eplan-month-col {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+}
+.eplan-month-col:hover {
+  transform: translateY(-3px);
+}
+.eplan-month-track {
+  transition: box-shadow 0.22s ease, outline-color 0.22s ease;
+  outline: 1px solid transparent;
+  border-radius: 12px;
+}
+.eplan-month-col:hover .eplan-month-track {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  outline: 1px solid var(--input-border);
+}
+.eplan-month-grid:hover .eplan-month-col:not(:hover) {
+  opacity: 0.62;
+}
+
+@media print {
+  @page { size: A4 landscape; margin: 7mm; }
+  :root, html[data-theme="dark"], [data-theme="dark"] {
+    --ground: #F5F7FA !important;
+    --surface: #FFFFFF !important;
+    --ink: #1A202C !important;
+    --muted: #5A6A80 !important;
+    --faint: #8896AB !important;
+    --hairline: #EDF1F5 !important;
+    --subtle-bg: #F0F4F8 !important;
+    --track-bg: #EEF2F6 !important;
+    --input-bg: #FFFFFF !important;
+    --input-border: #CBD5E1 !important;
+    --bar-workable: #E8ECF2 !important;
+    --bar-worked: #D3DAE2 !important;
+    --target-tick: #1E3A5F !important;
+    --avg-line: #1E3A5F !important;
+    --hero-color: #1E3A5F !important;
+    --status-behind-bg: #FDEEEB !important;
+    --status-behind-border: #F7CAC5 !important;
+    --status-amber-bg: #FEF6EA !important;
+    --status-amber-border: #F8DCB5 !important;
+    --status-ahead-bg: #E6F5EE !important;
+    --status-ahead-border: #B7E4CF !important;
+    --card-border: #E2E8F0 !important;
+    color-scheme: light !important;
+  }
+  html, body {
+    background: #F5F7FA !important;
+    color: #1A202C !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .eplan-app-shell { height: auto !important; overflow: visible !important; zoom: 0.78; }
+  .eplan-scroll-shell { overflow: visible !important; }
+  .eplan-no-print { display: none !important; }
+  header > div:first-child { padding-bottom: 12px !important; }
+  main { min-width: 1300px !important; min-height: 0 !important; padding: 18px 22px !important; }
+  .eplan-card { break-inside: avoid; page-break-inside: avoid; }
+}
+
+@keyframes eplanDemoPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(168, 130, 255, 0.75), 0 0 6px var(--color-purple);
+  }
+  50% {
+    opacity: 0.22;
+    transform: scale(0.82);
+    box-shadow: 0 0 0 5px rgba(168, 130, 255, 0), 0 0 2px var(--color-purple);
+  }
+}
+
+.eplan-demo-dot {
+  animation: eplanDemoPulse 1.5s infinite ease-in-out;
+}
+
+.eplan-simulated-btn {
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+/* Mantiene SEMPRE la salita delle schede (eplanCardIn), 
+   bloccando solo il rigonfiamento delle barre (eplanBarGrow) dopo la prima visita */
+.tab-visited-dashboard .eplan-tab-dashboard [style*="eplanBarGrowX"],
+.tab-visited-dashboard .eplan-tab-dashboard [style*="eplanBarGrowY"],
+.tab-visited-dashboard .eplan-tab-dashboard [style*="eplanFadeIn"],
+.tab-visited-dashboard .eplan-tab-dashboard .eplan-month-col *,
+.tab-visited-dashboard .eplan-tab-dashboard .eplan-month-track * {
+  animation: none !important;
+}
+
+.tab-visited-months .eplan-tab-months [style*="eplanBarGrowX"],
+.tab-visited-months .eplan-tab-months [style*="eplanBarGrowY"],
+.tab-visited-months .eplan-tab-months [style*="eplanFadeIn"] {
+  animation: none !important;
+}
+
+/* Transizione morbida tra Curve e Insights */
+.card-view-container {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-areas: "view";
+}
+
+.card-view-panel {
+  grid-area: view;
+  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1), transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-view-panel.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  visibility: visible;
+}
+
+.card-view-panel.inactive {
+  opacity: 0;
+  transform: translateY(6px);
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* Frosted Glass Privacy Blur */
+.privacy-target {
+  transition: filter 0.22s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.22s ease;
+}
+[data-privacy="true"] .privacy-target {
+  filter: blur(5.5px);
+  opacity: 0.42;
+  user-select: none;
+  pointer-events: none;
+  cursor: default;
+}
+/* Large numbers like 72px Hero Variable */
+[data-privacy="true"] .privacy-target-hero {
+  filter: blur(14px);
+  opacity: 0.42;
+  user-select: none;
+  pointer-events: none;
+  cursor: default;
+}
+
+/* Accelerator 2.5x Glow pulse */
+@keyframes acceleratorPulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(226, 157, 66, 0.45); }
+  50% { box-shadow: 0 0 0 7px rgba(226, 157, 66, 0); }
+}
+.accelerator-glow {
+  animation: acceleratorPulseGlow 2.4s infinite cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+/* Keyboard Shortcut Key Caps */
+.kbd-cap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  padding: 2px 7px;
+  font-family: 'Google Sans', 'Google Sans Text', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid var(--input-border);
+  background: var(--subtle-bg);
+  color: var(--ink);
+  box-shadow: 0 1px 0 var(--hairline), 0 2px 3px rgba(0,0,0,0.06);
+}
+[data-theme="dark"] .kbd-cap {
+  background: #282A2C;
+  border-color: #5E6267;
+  color: #E3E3E3;
+  box-shadow: 0 1px 0 #131314, 0 2px 4px rgba(0,0,0,0.35);
+}
+
+/* Enriched Month Hover Tooltip */
+.eplan-month-tooltip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  z-index: 50;
+  pointer-events: none;
+  transform: translateX(-50%);
+  animation: eplanPopoverInUp 0.16s cubic-bezier(0.16, 1, 0.3, 1) both;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  font-family: 'Google Sans Text', 'Google Sans', sans-serif !important;
+}
+[data-theme="dark"] .eplan-month-tooltip {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+}
+.eplan-month-tooltip::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: var(--card-border) transparent transparent transparent;
+}
+.eplan-month-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: var(--surface) transparent transparent transparent;
+}
+
+
+
+
+/* ==========================================================
+   DASHBOARD UNIFORM MARGINS & LAYOUT (Reference: 20px)
+   ========================================================== */
+
+/* Scroll container: keeps header fixed, scrolls content cleanly when viewport is shorter */
+.eplan-scroll-shell {
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--card-border) transparent;
+}
+.eplan-scroll-shell::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.eplan-scroll-shell::-webkit-scrollbar-track {
+  background: transparent;
+}
+.eplan-scroll-shell::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 99px;
+}
+.eplan-scroll-shell::-webkit-scrollbar-thumb:hover {
+  background: var(--faint);
+}
+
+/* Tab pane & Main layout: expand to fill tall screens, never shrink below natural content height */
+.eplan-tab-pane {
+  position: relative;
+  flex: 1 0 auto !important;
+  min-height: 100% !important;
+}
+
+.eplan-dashboard-main,
+.eplan-months-main {
+  width: 100%;
+  min-width: 1340px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 20px !important;
+  flex: 1 0 auto !important;
+}
+
+/* Grid & Months card: identical minimum height across both tabs so nothing ever clips on 14" screens */
+.eplan-dash-grid,
+.eplan-months-card {
+  min-height: 760px !important;
+}
+
+/* Grid & Column Gaps: uniformly 20px matching internal reference gap */
+.eplan-dash-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 20px !important;
+  align-items: stretch;
+  flex: 1 1 auto;
+}
+.eplan-dash-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px !important;
+  min-height: 0;
+}
+.eplan-dash-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px !important;
+  min-height: 0;
+}
+
+/* Left: Hero Card */
+.eplan-hero-card {
+  padding: 16px 22px 22px !important;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+.eplan-hero-val {
+  font-size: 60px;
+  line-height: 0.92;
+}
+.eplan-hero-pills {
+  margin-top: 2px;
+  margin-bottom: -8px;
+}
+
+/* Left: Monthly Chart Card */
+.eplan-month-chart-card {
+  padding: 16px 22px 14px;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.eplan-tab-dashboard .eplan-month-track {
+  min-height: 82px !important;
+}
+
+/* Right: Payout Simulator Card - larghezza costante al 100% come immagine allegata */
+.eplan-payout-card {
+  width: 100%;
+  padding: 12px 18px 10px !important;
+  gap: 7px !important;
+  flex: 1.55 1 0 !important;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.eplan-payout-svg-box {
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 195px;
+  position: relative;
+}
+
+/* Right: Total Variable Summary Card - proporzione 1.55:1 preservata, ma mai sotto il proprio contenuto */
+.eplan-summary-card {
+  padding: 14px 20px 12px !important;
+  gap: 10px !important;
+  flex: 1 1 0 !important;
+  min-height: fit-content !important;
+  justify-content: space-between;
+}
+
+/* Layout su schermi <= 1000px (1080p): compressione puramente verticale, margini uniformi a 20px */
+@media (max-height: 1000px) {
+  /* Header con respiro attorno al titolo */
+  header > div:first-child {
+    padding: 16px 24px 8px !important;
+  }
+  header > div.eplan-no-print:last-child {
+    min-height: 40px !important;
+    padding: 4px 24px 0 !important;
+  }
+  header button[style*="border-radius: 18px 18px 0 0"] {
+    padding: 7px 18px !important;
+    min-height: 34px !important;
+  }
+
+  /* Margini esterni RIGOROSAMENTE uniformi su tutti i 4 lati (20px) */
+  .eplan-dashboard-main {
+    padding: 20px !important;
+  }
+  .eplan-dash-grid {
+    gap: 20px !important;
+  }
+  .eplan-dash-left-col {
+    gap: 20px !important;
+  }
+  .eplan-dash-right-col {
+    gap: 20px !important;
+  }
+
+  /* Left: Hero Card compresso solo negli spazi, NON nel testo */
+  .eplan-hero-card {
+    padding: 12px 20px 20px !important;
+    gap: 8px !important;
+  }
+  .eplan-hero-val {
+    font-size: 60px !important;
+    line-height: 0.92 !important;
+  }
+  .eplan-hero-pills {
+    margin-top: 5px;
+    margin-bottom: -7px;
+  }
+
+  /* Left: Monthly Chart Card */
+  .eplan-month-chart-card {
+    padding: 12px 20px 10px !important;
+  }
+  .eplan-tab-dashboard .eplan-month-track {
+    min-height: 68px !important;
+  }
+
+  /* Right: Payout Card - compresso verticalmente senza toccare il grafico */
+  .eplan-payout-card {
+    width: 100% !important;
+    padding: 10px 16px 8px !important;
+    gap: 6px !important;
+    flex: 1.55 1 0 !important;
+    min-height: 0 !important;
+  }
+  .card-view-container {
+    min-height: 0 !important;
+  }
+  .eplan-payout-svg-box {
+    width: 100% !important;
+    min-height: 185px !important;
+  }
+
+  /* Right: Summary Card proporzione 1.55:1 preservata, mai compresso sotto il contenuto */
+  .eplan-summary-card {
+    padding: 12px 18px 10px !important;
+    gap: 8px !important;
+    flex: 1 1 0 !important;
+    min-height: fit-content !important;
+    justify-content: space-between !important;
+  }
+}
+
+/* Scroll verticale garantito automaticamente dalla min-height: 760px condivisa sopra */
+
+/* Su schermi più stretti (es. MacBook Pro 14" <= 1650px), la card Payout si adatta
+   all'altezza naturale dell'SVG senza creare fasce vuote sopra/sotto il grafico */
+@media (max-width: 1650px) {
+  .eplan-payout-card {
+    flex: 0 0 auto !important;
+  }
+  .eplan-payout-card .card-view-container {
+    flex: 0 0 auto !important;
+  }
+  .eplan-payout-svg-box {
+    flex: 0 0 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+  .eplan-payout-svg-box > svg {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+  }
+  .eplan-summary-card {
+    flex: 1 1 0 !important;
+    min-height: fit-content !important;
+  }
+}
+
+/* =========================================================
+   DEMO MODE SPOTLIGHT TUTORIAL (GUIDED TOUR)
+   ========================================================= */
+[data-tour] {
+  will-change: filter, opacity, box-shadow;
+  transition: filter 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+body[data-tour-step="hero"] [data-tour]:not([data-tour="hero"]),
+body[data-tour-step="months"] [data-tour]:not([data-tour="months"]),
+body[data-tour-step="payout"] [data-tour]:not([data-tour="payout"]),
+body[data-tour-step="summary"] [data-tour]:not([data-tour="summary"]),
+body[data-tour-step="mb-table"] [data-tour]:not([data-tour="mb-table"]),
+body[data-tour-step="mb-footer"] [data-tour]:not([data-tour="mb-footer"]) {
+  filter: blur(4px) saturate(65%) brightness(0.58) !important;
+  opacity: 0.28 !important;
+  pointer-events: none !important;
+}
+
+[data-theme="light"] body[data-tour-step="hero"] [data-tour]:not([data-tour="hero"]),
+[data-theme="light"] body[data-tour-step="months"] [data-tour]:not([data-tour="months"]),
+[data-theme="light"] body[data-tour-step="payout"] [data-tour]:not([data-tour="payout"]),
+[data-theme="light"] body[data-tour-step="summary"] [data-tour]:not([data-tour="summary"]),
+[data-theme="light"] body[data-tour-step="mb-table"] [data-tour]:not([data-tour="mb-table"]),
+[data-theme="light"] body[data-tour-step="mb-footer"] [data-tour]:not([data-tour="mb-footer"]) {
+  filter: blur(4px) saturate(70%) brightness(0.92) !important;
+  opacity: 0.34 !important;
+}
+
+body[data-tour-step="hero"] [data-tour="hero"],
+body[data-tour-step="months"] [data-tour="months"],
+body[data-tour-step="payout"] [data-tour="payout"],
+body[data-tour-step="summary"] [data-tour="summary"],
+body[data-tour-step="mb-table"] [data-tour="mb-table"],
+body[data-tour-step="mb-footer"] [data-tour="mb-footer"] {
+  position: relative;
+  z-index: 45 !important;
+  filter: none !important;
+  opacity: 1 !important;
+  pointer-events: none !important;
+  border: 1px solid var(--color-blue) !important;
+  box-shadow: 0 0 28px var(--color-blue-bg),
+              0 18px 44px rgba(0, 0, 0, 0.48) !important;
+}
+
+body[data-tour-step] main {
+  pointer-events: none !important;
+}
+
+@keyframes eplanTourBarFill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.eplan-tour-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--color-blue);
+  transform-origin: left center;
+  will-change: transform;
+  animation: eplanTourBarFill 6s linear forwards;
+}
+
+.eplan-tour-coachmark {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 120;
+  width: 430px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--color-blue);
+  border-radius: 20px;
+  padding: 16px 20px 15px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  font-family: 'Google Sans Text', 'Google Sans', sans-serif;
+  will-change: transform;
+  animation: eplanFadeIn 0.22s ease;
+  user-select: none;
+}
+
+.eplan-tour-coachmark.is-ready {
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.25s ease;
+}
+
+.eplan-tour-trigger-btn:hover {
+  filter: brightness(1.1);
+}
+
+/* =========================================================
+   EXPANDING HEADER ACTION PILLS (PRIVACY, THEME, TUTORIAL, SETTINGS)
+   ========================================================= */
+.eplan-hdr-exp-btn {
+  height: 32px;
+  min-width: 32px;
+  padding: 0 7px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  cursor: pointer;
+  overflow: hidden;
+  font: 500 12.5px/1 'Google Sans Text', 'Google Sans', sans-serif;
+  transition: background-color 0.22s ease,
+              border-color 0.22s ease,
+              color 0.22s ease,
+              padding 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.22s ease,
+              filter 0.18s ease !important;
+}
+
+.eplan-hdr-exp-btn:hover,
+.eplan-hdr-exp-btn.is-active {
+  padding: 0 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.eplan-hdr-exp-amber {
+  background: var(--color-amber-bg);
+  border: 1px solid var(--color-amber-border);
+  color: var(--color-amber);
+}
+
+.eplan-hdr-exp-purple {
+  background: var(--color-purple-bg);
+  border: 1px solid var(--color-purple-border);
+  color: var(--color-purple);
+}
+
+.eplan-hdr-exp-blue {
+  background: var(--color-blue-bg);
+  border: 1px solid var(--color-blue-border);
+  color: var(--color-blue);
+}
+
+.eplan-hdr-exp-green {
+  background: var(--color-green-bg);
+  border: 1px solid var(--color-green-border);
+  color: var(--color-green);
+}
+
+.eplan-hdr-exp-label {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-right: 0;
+  transition: max-width 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.22s ease,
+              margin-right 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.eplan-hdr-exp-btn:hover .eplan-hdr-exp-label,
+.eplan-hdr-exp-btn.is-active .eplan-hdr-exp-label {
+  max-width: 76px;
+  opacity: 1;
+  margin-right: 6px;
+}
+
+.eplan-hdr-gear-btn:hover svg {
+  transform: rotate(45deg) !important;
+}
+
+/* Gmail-style minimalist circular icon buttons in Header */
+.eplan-gmail-icon-btn {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.eplan-gmail-icon-btn:hover {
+  background: var(--subtle-bg);
+  color: var(--ink);
+}
+
+.eplan-gmail-icon-btn.is-active {
+  background: var(--color-blue-bg);
+  color: var(--ink);
+}
+
+.eplan-gmail-icon-btn.is-gear:hover svg {
+  transform: rotate(45deg);
+}
+
+/* =========================================================
+   GEMINI AI SLIDE-OVER DRAWER
+   ========================================================= */
+@keyframes eplanDrawerSlideIn {
+  from { transform: translateX(100%); opacity: 0.4; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes eplanTypingDot {
+  0%, 80%, 100% { transform: scale(0.7); opacity: 0.35; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+.eplan-gemini-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  background: rgba(10, 12, 16, 0.38);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.24s ease, visibility 0.24s ease;
+}
+
+.eplan-gemini-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.eplan-gemini-drawer {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  bottom: 20px;
+  width: 420px;
+  max-width: calc(100vw - 40px);
+  z-index: 9991;
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.42);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Google Sans Text', 'Google Sans', sans-serif;
+  transform: translateX(calc(100% + 28px));
+  opacity: 0.4;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.24s ease,
+              visibility 0.28s ease;
+}
+
+.eplan-gemini-drawer.is-open {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.eplan-gemini-messages {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--card-border) transparent;
+}
+
+.eplan-gemini-messages::-webkit-scrollbar {
+  width: 5px;
+}
+
+.eplan-gemini-messages::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 99px;
+}
+
+.eplan-gemini-chip {
+  font: 500 12px/1.2 'Google Sans Text', sans-serif;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--subtle-bg);
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.eplan-gemini-chip:hover {
+  border-color: var(--color-blue-border);
+  background: var(--color-blue-bg);
+  color: var(--color-blue-text);
+}
+
+.eplan-gemini-suggest {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font: 400 13.5px/1.35 'Google Sans Text', sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.eplan-gemini-suggest:hover {
+  background: var(--subtle-bg);
+}
+
+.eplan-gemini-composer {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid var(--card-border);
+  background: var(--input-bg);
+  padding: 12px 10px 8px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eplan-gemini-composer textarea:focus,
+.eplan-gemini-composer textarea:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.eplan-gemini-model-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font: 500 12.5px/1.45 'Google Sans Text', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.eplan-gemini-model-btn:hover {
+  background: var(--subtle-bg);
+}
+
+.eplan-gemini-model-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font: 400 12.5px/1.25 'Google Sans Text', sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+.eplan-gemini-model-opt:hover {
+  background: var(--subtle-bg);
+}
+
+.eplan-gemini-typing span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-blue);
+  animation: eplanTypingDot 1.2s infinite ease-in-out both;
+}
+
+.eplan-gemini-typing span:nth-child(2) { animation-delay: 0.18s; }
+.eplan-gemini-typing span:nth-child(3) { animation-delay: 0.36s; }
+
+/* Material 3 accessible keyboard focus ring & subtle pointer pressed state */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-blue) !important;
+  outline-offset: 2px;
+}
+
+button:not(:disabled):active {
+  transform: scale(0.985);
+}
+
+/* Wide 2-column Settings modal grid & bidirectional open/close animation */
+.eplan-settings-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.eplan-settings-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.eplan-settings-dialog {
+  opacity: 0;
+  transform: translateY(-10px) scale(0.97);
+  will-change: transform, opacity;
+  transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.eplan-settings-backdrop.is-open .eplan-settings-dialog {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.eplan-settings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.eplan-settings-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.eplan-settings-full {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 780px) {
+  .eplan-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
